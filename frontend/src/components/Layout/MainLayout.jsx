@@ -1,0 +1,8 @@
+// src/components/Layout/MainLayout.jsx
+import React from "react";
+
+const MainLayout = ({ children }) => {
+  return <div className="main-layout">{children}</div>;
+};
+
+export default MainLayout;
